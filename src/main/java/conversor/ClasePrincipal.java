@@ -1,3 +1,5 @@
+package conversor;
+
 import javax.swing.*;
 
 public class ClasePrincipal {
